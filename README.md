@@ -1,2 +1,1 @@
-# carnet-recettes
-Mon carnet de recettes versionné
+# Carnet de recettes de Hugo
