@@ -7,3 +7,4 @@
 ## Préparation
 1. Mélanger farine et oeufs.
 2. Ajouter le lait petit à petit.
+- 1 pinée de sel
